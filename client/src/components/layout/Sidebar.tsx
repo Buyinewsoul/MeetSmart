@@ -21,26 +21,22 @@ const Sidebar = ({ user }: SidebarProps) => {
       <div className="p-4 border-b">
         <h1 className="text-xl font-bold text-primary flex items-center">
           <Mic className="h-6 w-6 mr-2" />
-          VoiceNote
+          MeetSmart
         </h1>
       </div>
       
       <nav className="mt-6">
         <ul>
           <li className="mb-1">
-            <Link href="/">
-              <a className={`flex items-center px-4 py-3 ${isActive("/")}`}>
-                <Home className="h-5 w-5 mr-3" />
-                Dashboard
-              </a>
+            <Link href="/" className={`flex items-center px-4 py-3 ${isActive("/")}`}>
+              <Home className="h-5 w-5 mr-3" />
+              Dashboard
             </Link>
           </li>
           <li className="mb-1">
-            <Link href="/meetings">
-              <a className={`flex items-center px-4 py-3 ${isActive("/meetings")}`}>
-                <Mic className="h-5 w-5 mr-3" />
-                Meetings
-              </a>
+            <Link href="/meetings" className={`flex items-center px-4 py-3 ${isActive("/meetings")}`}>
+              <Mic className="h-5 w-5 mr-3" />
+              Meetings
             </Link>
           </li>
           <li className="mb-1">

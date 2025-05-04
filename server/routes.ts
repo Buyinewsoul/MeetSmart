@@ -225,7 +225,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
       day: 'numeric'
     });
     
-    let minutes = `MEETING MINUTES\n\n`;
+    let minutes = `MEETSMART MEETING MINUTES\n\n`;
     minutes += `Title: ${meeting.title}\n`;
     minutes += `Date: ${date}\n`;
     
